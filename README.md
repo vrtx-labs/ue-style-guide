@@ -349,7 +349,6 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 | Asset Type                 | Prefix     | Suffix     | Notes                            |
 | -------------------------- | ---------- | ---------- | -------------------------------- |
 | Animated Vector Field      | VFA_       |            |                                  |
-| Camera Anim                | CA_        |            |                                  |
 | Color Curve                | Curve_     | _Color     |                                  |
 | Curve Table                | Curve_     | _Table     |                                  |
 | Data Asset                 | *_         |            | Prefix should be based on class. |
@@ -359,7 +358,6 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 | Force Feedback Effect      | FFE_       |            |                                  |
 | Landscape Grass Type       | LG_        |            |                                  |
 | Landscape Layer            | LL_        |            |                                  |
-| Matinee Data               | Matinee_   |            |                                  |
 | Media Player               | MP_        |            |                                  |
 | Object Library             | OL_        |            |                                  |
 | PCG Graph                  | PCG_       |            |                                  |
@@ -391,9 +389,9 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
-| Physical Material       | PM_        |            |                                  |
-| Physics Asset	          | PHYS_      |            |                                  |
-| Destructible Mesh       | DM_        |            |                                  |
+| Physical Material         | PM_        |            |                                  |
+| Physics Asset             | PHYS_      |            |                                  |
+| Chaos Geometry Collection | GC_        |            | Replaces the legacy Destructible Mesh. |
 
 <a name="anc-sounds"></a>
 <a name="1.2.10"></a>

@@ -251,9 +251,12 @@ When naming an asset, use these tables to determine the prefix and suffix to use
 | Animation Sequence      | A_         |            |                                  |
 | Blend Space             | BS_        |            |                                  |
 | Blend Space 1D          | BS_        |            |                                  |
+| IK Rig                  | IKR_       |            |                                  |
+| IK Retargeter           | RTG_       |            |                                  |
 | Level Sequence          | LS_        |            |                                  |
 | Morph Target            | MT_        |            |                                  |
 | Paper Flipbook          | PFB_       |            |                                  |
+| Pose Asset              | PA_        |            |                                  |
 | Rig                     | Rig_       |            |                                  |
 | Control Rig             | CR_        |            |                                  |
 | Skeletal Mesh           | SK_        |            |                                  |
@@ -327,7 +330,8 @@ When naming an asset, use these tables to determine the prefix and suffix to use
 | Media Texture           | MT_        |            |                                  |
 | Render Target           | RT_        |            |                                  |
 | Cube Render Target      | RTC_       |            |                                  |
-| Texture Light Profile   | TLP        |            |                                  |
+| Texture Light Profile   | TLP_       |            |                                  |
+| Runtime Virtual Texture | RVT_       |            |                                  |
 
 <a name="anc-textures-packing"></a>
 <a name="1.2.6.1"></a>
@@ -358,6 +362,8 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 | Matinee Data               | Matinee_   |            |                                  |
 | Media Player               | MP_        |            |                                  |
 | Object Library             | OL_        |            |                                  |
+| PCG Graph                  | PCG_       |            |                                  |
+| PCG Settings               | PCGS_      |            |                                  |
 | Redirector                 |            |            | These should be fixed up ASAP.   |
 | Sprite Sheet               | SS_        |            |                                  |
 | Static Vector Field        | VF_        |            |                                  |
@@ -365,6 +371,7 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 | Substance Instance Factory | SIF_       |            |                                  |
 | Touch Interface Setup      | TI_        |            |                                  |
 | Vector Curve               | Curve_     | _Vector    |                                  |
+| World Partition Data Layer | DL_        |            |                                  |
 
 <a name="anc-paper2d"></a>
 <a name="1.2.8"></a>
@@ -422,8 +429,11 @@ Packing 4 channels of data into a texture (RGBA) is not recommended except for a
 
 | Asset Type              | Prefix     | Suffix     | Notes                            |
 | ----------------------- | ---------- | ---------- | -------------------------------- |
-| Particle System         | PS_        |            |                                  |
-| Material (Post Process) | PP_        |            |                                  |
+| Particle System              | PS_   |            | Legacy Cascade system. Prefer Niagara for new work. |
+| Material (Post Process)      | PP_   |            |                                  |
+| Niagara System               | NS_   |            |                                  |
+| Niagara Emitter              | NE_   |            |                                  |
+| Niagara Parameter Collection | NPC_  |            |                                  |
 
 **[⬆ Back to Top](#table-of-contents)**
 

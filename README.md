@@ -324,6 +324,7 @@ When naming an asset, use these tables to determine the prefix and suffix to use
 | Texture (Emissive)      | T_         | _E         |                                  |
 | Texture (Mask)          | T_         | _MK        |                                  |
 | Texture (Specular)      | T_         | _S         |                                  |
+| Texture (Displacement)  | T_         | _DP        | PB: DP instead of DISP?          |
 | Texture (Metallic)      | T_         | _M         |                                  |
 | Texture (Packed)        | T_         | _*         | See notes below about [packing](#anc-textures-packing). |
 | Texture Cube            | TC_        |            |                                  |
